@@ -15,6 +15,6 @@ final readonly class Home
 
 	public function render(): void
 	{
-		$this->latte->render(__DIR__ . '/templates/Home.latte');
+		$this->latte->render(__DIR__ . '/templates/home.latte');
 	}
 }
